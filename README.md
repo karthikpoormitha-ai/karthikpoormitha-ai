@@ -1,6 +1,4 @@
-<a href="https://github.com/karthikpoormitha-ai">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Karthik%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Builder%20%7C%20Product%20Thinker&descAlignY=62&descSize=16" />
-</a>
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Karthik%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Builder%20%7C%20Product%20Thinker&descAlignY=62&descSize=16)
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=karthikpoormitha-ai&style=flat-square&color=70a5fd&label=Profile+Views" alt="Profile Views" />
@@ -21,7 +19,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I%27m+Karthik+S+%F0%9F%91%8B;AI+%26+Data+Science+Engineer+%F0%9F%A4%96;Product+Builder+%7C+UI%2FUX+Thinker+%F0%9F%8E%A8;Turning+Ideas+Into+Scalable+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I%27m+Karthik+S;AI+%26+Data+Science+Engineer;Product+Builder+%7C+UI%2FUX+Thinker;Turning+Ideas+Into+Scalable+Solutions" alt="Typing SVG" />
 </div>
 
 ---
@@ -68,7 +66,6 @@ class KarthikS:
 
 me = KarthikS()
 print(me.motto())
-# >> Build. Learn. Iterate. Impact.
 ```
 
 <br clear="both"/>
@@ -289,4 +286,4 @@ print(me.motto())
   <a href="https://github.com/karthikpoormitha-ai">🐱 GitHub</a>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" />
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
